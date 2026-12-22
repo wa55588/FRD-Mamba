@@ -1,3 +1,5 @@
-from .FRD_Mamba import FRDMamba
+from .SAFD_Mamba import SAFDMamba
 
-__all__ = ["FRDMamba"]
+FRDMamba = SAFDMamba
+
+__all__ = ["SAFDMamba"]
