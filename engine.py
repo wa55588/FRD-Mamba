@@ -9,7 +9,7 @@ import torch.nn.functional as F
 
 from losses import segmentation_loss
 from metrics import Metrics
-from models import FRDMamba
+from models import SAFDMamba
 
 
 def load_config(filename: str | Path, data_root=None, manifest=None) -> dict:
@@ -36,7 +36,7 @@ def make_model(cfg, device, checkpoint=None, pretrained=None) -> nn.Module:
         options["pretrained_weights"] = None
     elif pretrained:
         options["pretrained_weights"] = pretrained
-    model = FRDMamba(**options)
+    model = SAFDMamba(**options)
     if checkpoint is not None:
         restore(model, checkpoint)
     return model.to(device)
