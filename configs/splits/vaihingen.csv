@@ -1,0 +1,17 @@
+id,split,optical,elevation,label,eval_label,height,width
+1,train,tiles/1/optical.npy,tiles/1/elevation.npy,tiles/1/label.npy,tiles/1/eval_label.npy,2569,1919
+3,train,tiles/3/optical.npy,tiles/3/elevation.npy,tiles/3/label.npy,tiles/3/eval_label.npy,3007,2006
+23,train,tiles/23/optical.npy,tiles/23/elevation.npy,tiles/23/label.npy,tiles/23/eval_label.npy,2546,1903
+26,train,tiles/26/optical.npy,tiles/26/elevation.npy,tiles/26/label.npy,tiles/26/eval_label.npy,1783,2995
+7,train,tiles/7/optical.npy,tiles/7/elevation.npy,tiles/7/label.npy,tiles/7/eval_label.npy,2557,1887
+13,train,tiles/13/optical.npy,tiles/13/elevation.npy,tiles/13/label.npy,tiles/13/eval_label.npy,2558,2818
+17,train,tiles/17/optical.npy,tiles/17/elevation.npy,tiles/17/label.npy,tiles/17/eval_label.npy,1281,2336
+32,train,tiles/32/optical.npy,tiles/32/elevation.npy,tiles/32/label.npy,tiles/32/eval_label.npy,2555,1980
+34,train,tiles/34/optical.npy,tiles/34/elevation.npy,tiles/34/label.npy,tiles/34/eval_label.npy,2555,1388
+37,train,tiles/37/optical.npy,tiles/37/elevation.npy,tiles/37/label.npy,tiles/37/eval_label.npy,1995,1996
+11,val,tiles/11/optical.npy,tiles/11/elevation.npy,tiles/11/label.npy,tiles/11/eval_label.npy,2566,1893
+28,val,tiles/28/optical.npy,tiles/28/elevation.npy,tiles/28/label.npy,tiles/28/eval_label.npy,2567,1917
+5,test,tiles/5/optical.npy,tiles/5/elevation.npy,tiles/5/label.npy,tiles/5/eval_label.npy,2557,1887
+21,test,tiles/21/optical.npy,tiles/21/elevation.npy,tiles/21/label.npy,tiles/21/eval_label.npy,2546,1903
+15,test,tiles/15/optical.npy,tiles/15/elevation.npy,tiles/15/label.npy,tiles/15/eval_label.npy,2565,1919
+30,test,tiles/30/optical.npy,tiles/30/elevation.npy,tiles/30/label.npy,tiles/30/eval_label.npy,2563,1934
