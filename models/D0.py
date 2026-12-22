@@ -1,4 +1,4 @@
-# Modified for FRD-Mamba. See NOTICE.
+
 from __future__ import annotations
 
 from math import isfinite
